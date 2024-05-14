@@ -40,10 +40,11 @@ https://www.docker.com/products/docker-desktop/
 
 Dockerデスクトップを起動し、「Start」→「Skip tuotrial」→「Settings（歯車アイコン）」と進め「Use the WSL 2 based engine」にチェックが入っていることを確認します。
 
+![image](https://github.com/june1983/docker-lamp/wiki/images/screenshot_03.png)
 
 さらに設定の「Resoures」→「WSL integration」→ 「Enable integration with additional distros:」の「Ubuntu」をONにして「Apply & restart」する
 
-
+![image](https://github.com/june1983/docker-lamp/wiki/images/screenshot_04.png)
 
 この状態にすることで、PowerShellからもWSL2からもDockerが呼び出せるようになります。
 

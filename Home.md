@@ -1,5 +1,4 @@
-# Docker開発環境の準備
+## # Docker開発環境の準備
 
-## Mac
-
-## Windows
+* Mac
+* Windows

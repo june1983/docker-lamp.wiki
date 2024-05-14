@@ -114,7 +114,7 @@ sudo apt install make
 
 
 
-### ▼参考記事
+**▼参考記事**
 
 [ゼロからわかるLinuxサーバー超入門 Ubuntu対応版](https://gihyo.jp/book/2023/978-4-297-13427-3/content/wsl2install)
 

@@ -9,7 +9,7 @@ Windowsの画面下部検索欄で「Windowsの機能」といった形で検索
 
 にチェックを入れます。
 
-![image](wiki/images/screenshot_01.jpg)
+![image](https://github.com/june1983/docker-lamp/wiki/images/screenshot_01.jpg)
 
 ![image](wiki/images/screenshot_02.jpg)
 

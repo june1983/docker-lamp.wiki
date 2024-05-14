@@ -9,9 +9,9 @@ Windowsの画面下部検索欄で「Windowsの機能」といった形で検索
 
 にチェックを入れます。
 
-![image](wiki/images/screenshot_01.png)
+![image](wiki/images/screenshot_01.jpg)
 
-![image](wiki/images/screenshot_02.png)
+![image](wiki/images/screenshot_02.jpg)
 
 ## WSL2を既定のバージョンとして設定する
 WindowsのPowerShellを起動し、次のコマンドを実行します。
